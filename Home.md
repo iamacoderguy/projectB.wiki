@@ -5,3 +5,4 @@ Some ideas for projectB:
 1. Error handling in node.js and express.js
 1. Best practices of debugging and logging
 1. Configuration and security
+1. https://www.codementor.io/npostolovski/40-side-project-ideas-for-software-engineers-g8xckyxef
