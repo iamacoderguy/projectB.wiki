@@ -6,3 +6,4 @@ Some ideas for projectB:
 1. Best practices of debugging and logging
 1. Configuration and security
 1. https://www.codementor.io/npostolovski/40-side-project-ideas-for-software-engineers-g8xckyxef
+1. https://www.freecodecamp.org/news/every-time-you-build-a-to-do-list-app-a-puppy-dies-505b54637a5d/
