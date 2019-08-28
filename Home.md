@@ -8,3 +8,5 @@ Some ideas for projectB:
 1. https://expressjs.com/en/advanced/best-practice-performance.html
 1. https://www.codementor.io/npostolovski/40-side-project-ideas-for-software-engineers-g8xckyxef
 1. https://www.freecodecamp.org/news/every-time-you-build-a-to-do-list-app-a-puppy-dies-505b54637a5d/
+1. Licenses
+
