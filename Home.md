@@ -10,4 +10,6 @@ Some ideas for projectB:
 1. https://www.codementor.io/npostolovski/40-side-project-ideas-for-software-engineers-g8xckyxef
 1. https://www.freecodecamp.org/news/every-time-you-build-a-to-do-list-app-a-puppy-dies-505b54637a5d/
 1. Licenses
+1. https://nodefunction.com/nodejs/node-js-roadmap-a-route-from-beginners-to-become-expert-developer/
+1. https://github.com/aliyr/Nodejs-Developer-Roadmap
 
