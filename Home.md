@@ -4,7 +4,7 @@ Some ideas for projectB:
 1. Architectural patterns for server-side 
 1. Error handling in node.js and express.js
 1. Best practices of debugging and logging
-1. Configuration and security (https://nodesecroadmap.fyi/)
+1. Configuration and security (https://nodesecroadmap.fyi/) :heavy_check_mark:
 1. Authentication and authorization
 1. https://expressjs.com/en/advanced/best-practice-performance.html
 1. https://www.codementor.io/npostolovski/40-side-project-ideas-for-software-engineers-g8xckyxef
